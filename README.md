@@ -1,3 +1,5 @@
+
+
 # YOLO OpenCL Inference Engine (Linux & Windows)
 
 A very light weight inference engine of **tiny-YOLO** object detection system for OpenCL based graphics cards/devices operating in Linux and Windows environments.
@@ -56,7 +58,7 @@ Ensure that OpenCV is built with GTK+ 2.x and C++11 support.
   Open command prompt & browse to the build directory
   Type 
   
- > YoloOCLInference.exe -input <image> -display <0/1> - save <0/1>
+ > YoloOCLInference.exe -input <image> -display <0/1> -save <0/1>
     
  eg:  
  > YoloOCLInference.exe -input pedestrians.jpg -display 1 -save 0
@@ -87,9 +89,3 @@ Thanks to the authors of following repos.
 * https://github.com/pjreddie/darknet
 * https://github.com/CNugteren/CLBlast
 * https://github.com/AlexeyAB/darknet
-
-
-
-
-
-
